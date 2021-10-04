@@ -12,7 +12,7 @@ sudo chown root:bpe codex-process-feasibility-0.1.0.jar
 ### Configuration
 The following list highlights environment variables that can be set in the `/opt/bpe/docker-compose.yml` file. See [[Configuration Parameters v0.1.0]] for a full list of all options.
 
-## Research Data Portal for Health (FDGP) Configuration
+## Research Data Portal for Health (FDPG) Configuration
 ### Download Process Plugin
 - Add the [jar-placeholder]() to the folder `/opt/bpe/process`. Make sure the file is readable by the bpe user or group, for example by executing:
 ```
